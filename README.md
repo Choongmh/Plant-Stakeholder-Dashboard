@@ -51,16 +51,16 @@ One web page that brings **production, utilities and insight** together for all 
 ## ⚙ How it works
 
 ```mermaid
-flowchart LR
-    A["🔧 Process historian<br/>(PI)"] -->|PI DataLink pull<br/>daily 10:00| B["📊 Excel workbook<br/>Raw_Data"]
-    B --> C["🧮 Calc sheets<br/>Units · Utilities · PU<br/>status rules"]
-    D["📄 Shift reports"] --> E["🤖 AI insight prompt<br/>(Copilot in Excel)"]
+flowchart TD
+    A["🔧 Process historian (PI)"] -->|Daily PI DataLink pull| B["📊 Excel workbook: Raw_Data"]
+    B --> C["🧮 Calc sheets: Units, Utilities, PU, status rules"]
+    D["📄 Shift reports"] --> E["🤖 AI insight prompt: Copilot in Excel"]
     C --> E
-    E --> F["💾 Stored insight<br/>Daily · Weekly · Monthly"]
-    C --> G["⚡ VBA macro<br/>Export JS"]
+    E --> F["💾 Stored insight: Daily, Weekly, Monthly"]
+    C --> G["⚡ VBA macro: Export JS"]
     F --> G
     G -->|live_data.js| H["🌐 HTML dashboard"]
-    H --> I["👔 Managers<br/>one big view"]
+    H --> I["👔 Managers: one big view"]
 ```
 
 1. **Pull:** one button pulls only the missing day from the historian and stores it as values.
