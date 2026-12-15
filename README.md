@@ -4,7 +4,8 @@
 
 **[Live demo](https://choongmh.github.io/Plant-Stakeholder-Dashboard/)** 
 
-<img src="docs/01-production-overview.png" alt="Production dashboard overview" width="90%">
+<img width="2160" height="1350" alt="01-production-overview" src="https://github.com/user-attachments/assets/f6ffeb92-8942-4b02-8c18-c6d1b13202ad" />
+
 
 </div>
 
@@ -82,7 +83,8 @@ Then pick a date, week or month from the box under them. **Every number on the p
 
 ### 3️⃣ Scan the unit tiles
 
-<img src="docs/02-unit-tiles.png" alt="Unit tiles" width="90%">
+<img width="2160" height="1350" alt="02-unit-tiles" src="https://github.com/user-attachments/assets/458dae3d-5283-4df5-9159-1aabffc72885" />
+
 
 Each tile is one plant unit:
 
@@ -98,13 +100,15 @@ Each tile is one plant unit:
 
 ### 4️⃣ Check the utilities
 
-<img src="docs/03-utilities-monitoring.png" alt="Utilities monitoring" width="90%">
+<img width="2160" height="1350" alt="03-utilities-monitoring" src="https://github.com/user-attachments/assets/d9f6540b-8c6c-4df8-8b91-ea37951e7096" />
+
 
 Scroll down to **Utilities Monitoring** for steam (HP/MP/LP), hydrogen production and consumption, and flaring for each complex. Click **INSIGHT →** for the utilities story.
 
 ### 5️⃣ Read the story
 
-<img src="docs/04-production-insight.png" alt="Production insight" width="90%">
+<img width="2160" height="1350" alt="04-production-insight" src="https://github.com/user-attachments/assets/8d90f4ff-0138-4c10-ab8b-b8a4cde78636" />
+
 
 Click **INSIGHT →** on any complex to see:
 
@@ -120,6 +124,5 @@ Switch complex or period with the filter bar, use ‹ › to step through days, 
 ## 👤 Author
 
 **Choong Ming Hang**
-Data Science student, Universiti Malaya
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](www.linkedin.com/in/minghangchoong)
+Data Science student, Universiti Malaya
